@@ -2,7 +2,7 @@
     "name": "nextcloud/caldav-sync",
     "description": "Bidirectional CalDAV synchronization app for Nextcloud",
     "type": "nextcloud-app",
-    "license": "GPL-3.0",
+    "license": "GPL-3.0-only",
     "authors": [
         {
             "name": "Markus Begerow",
