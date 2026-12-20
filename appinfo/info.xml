@@ -14,7 +14,7 @@
         - Manual and scheduled sync options
     ]]></description>
     <version>1.0.0</version>
-    <licence>gpl</licence>
+    <licence>gpl3</licence>
     <author mail="mail@markus-begerow.de">Markus Begerow</author>
     <namespace>CalDavSync</namespace>
     <category>office</category>
